@@ -1,0 +1,4 @@
+URL: "http://localhost:3000"
+BROWSER: "chrome"
+VALID_USER: "poni_automation"
+VALID_PASSWORD: "Password123"

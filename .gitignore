@@ -1,0 +1,5 @@
+.venv/
+reports/
+log.html
+report.html
+output.xml
